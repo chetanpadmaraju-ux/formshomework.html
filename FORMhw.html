@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Book donation form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Book Donation Form</h1>
+    <p>This is our book donation form.Please fill out the information below to donate books.</p>
+    <form action="submit_form.php" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <label for="book_title">Book Title:</label>
+        <input type="text" id="book_title" name="book_title" required><br><br>
+
+        <label for="author">Author:</label>
+        <input type="text" id="author" name="author"><br><br>
+
+        <label for="condition">Condition of the Book:</label>
+        <select id="condition" name="condition">
+            <option value="new">New</option>
+            <option value="good">Good</option>
+            <option value="fair">Fair</option>
+            <option value="poor">Poor</option>
+        </select><br><br>
+
+        <fieldset>
+            <legend>Donation Type:</legend>
+            <input type="radio" id="individual" name="donation_type" value="individual" required>
+            <label for="individual">Individual</label><br>
+            <input type="radio" id="family_or_group_of_people" name="donation_type" value="family_or_group">
+            <label for="family_or_group">Family or Group</label>
+        </fieldset><br>
+
+        <label for="description">Description of the Book:</label><br>
+        <textarea id="description" name="description" rows="4" cols="40"
+            placeholder="Describe the book, its topic, or any special details"></textarea><br><br>
+
+        <input type="submit" value="Donate Book">
+    </form>
+
+</body>
+</html>
